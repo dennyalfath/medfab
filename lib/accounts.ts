@@ -7,12 +7,12 @@ import type { Account } from './types'
  * (the email is used as the PostHog distinct id) and keep the role.
  */
 export const ACCOUNTS: Account[] = [
-  { username: 'planner1', password: 'medfab123', name: 'Sari Wulandari', email: 'planner1@medfab.test', role: 'planner' },
-  { username: 'planner2', password: 'medfab123', name: 'Budi Santoso', email: 'planner2@medfab.test', role: 'planner' },
-  { username: 'quality1', password: 'medfab123', name: 'Dewi Anggraini', email: 'quality1@medfab.test', role: 'quality' },
-  { username: 'quality2', password: 'medfab123', name: 'Raka Pratama', email: 'quality2@medfab.test', role: 'quality' },
-  { username: 'manager1', password: 'medfab123', name: 'Hana Kusuma', email: 'manager1@medfab.test', role: 'manager' },
-  { username: 'manager2', password: 'medfab123', name: 'Joko Susilo', email: 'manager2@medfab.test', role: 'manager' },
+  { username: 'planner1', password: '123', name: 'Son Iya', email: 'son@medfab.test', role: 'planner' },
+  { username: 'planner2', password: '123', name: 'An Nando', email: 'nan@medfab.test', role: 'planner' },
+  { username: 'quality1', password: '123', name: 'Afri Doru', email: 'doru@medfab.test', role: 'quality' },
+  { username: 'quality2', password: '123', name: 'Jun Naedi', email: 'jun@medfab.test', role: 'quality' },
+  { username: 'manager1', password: '123', name: 'Dominic Toretto', email: 'dom@medfab.test', role: 'manager' },
+  { username: 'manager2', password: '123', name: 'Dave Vid', email: 'dave@medfab.test', role: 'manager' },
 ]
 
 export function findAccount(login: string): Account | undefined {
